@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIGMA · Statistical Inference, Geometry, and Mathematical Analysis</title>
+<meta name="description" content="SIGMA is an interactive workspace for the mathematics of intelligence: probability, Bayesian inference, calculus, optimization, linear algebra, stochastic processes and neural networks, running entirely in your browser.">
+<meta property="og:title" content="SIGMA · An interactive workspace for the mathematics of intelligence">
+<meta property="og:description" content="Define distributions, functions, matrices and models; connect them; and watch every dependent result follow when you change one.">
+<meta name="theme-color" content="#0b111b">
+<link rel="icon" href="/*FAVICON*/">
+<style>
+/*FONTS*/
+/*CSS*/
+</style>
+</head>
+<body>
+<div id="app" data-view="home">
+  <header class="bar">
+    <button class="brand" id="home" title="Home"><i data-mark="glyph"></i><span>SIGMA</span></button>
+    <input class="title work" id="title" aria-label="Workspace title" spellcheck="false">
+    <div class="seg work" id="modes" role="group" aria-label="View">
+      <button data-mode="notebook" aria-pressed="true">Notebook</button>
+      <button data-mode="lab" aria-pressed="false">Laboratory</button>
+      <button data-mode="graph" aria-pressed="false">Graph</button>
+      <button data-mode="present" aria-pressed="false">Present</button>
+    </div>
+    <span class="grow"></span>
+    <nav class="nav" aria-label="Main">
+      <div class="dd"><button class="ddb" aria-haspopup="true" aria-expanded="false">Experiments</button><div class="menu mega" id="m-exp" role="menu"></div></div>
+      <div class="dd"><button class="ddb" aria-haspopup="true" aria-expanded="false">Workspace</button><div class="menu" id="m-work" role="menu"></div></div>
+      <div class="dd"><button class="ddb" aria-haspopup="true" aria-expanded="false">About</button><div class="menu" id="m-about" role="menu"></div></div>
+      <button class="btn gold work" id="share">Share</button>
+      <button class="icon" id="theme"></button>
+    </nav>
+    <div class="sub work">
+      <button class="btn sm" id="libBtn">Library</button>
+      <button class="btn sm" id="insBtn">Inspector</button>
+    </div>
+  </header>
+  <aside class="left" aria-label="Library">
+    <section><h2>Experiments</h2><div id="templates"></div></section>
+    <section><h2>Add an object</h2><div id="objects"></div></section>
+    <section><h2>How to write it</h2><div id="syntax"></div></section>
+  </aside>
+  <main class="center">
+    <div id="notebook">
+      <div id="cells"></div>
+      <div class="newcell"><input id="new" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Define an object or ask a question, then press Enter" aria-label="New line"></div>
+      <p class="hint" id="empty" hidden>Try <code>X ~ Normal(0, 1)</code>, then <code>Y = X^2</code>, then <code>Cov(X, Y)</code>. The Experiments menu has complete examples.</p>
+    </div>
+    <div id="graph" hidden></div>
+    <div id="pnav"><button class="btn sm" id="pprev" aria-label="Previous">←</button><span id="pcount"></span><button class="btn sm" id="pnext" aria-label="Next">→</button><button class="btn sm" id="pexit">Exit</button></div>
+  </main>
+  <aside class="right" id="inspector" aria-label="Inspector"></aside>
+  <section id="homeView">
+    <canvas id="homeFx" aria-hidden="true"></canvas>
+    <div class="hero">
+      <i class="seal" data-mark="seal"></i>
+      <h1>SIGMA</h1>
+      <p class="full">Statistical Inference, Geometry, and Mathematical Analysis</p>
+      <p class="tag">An interactive workspace for the mathematics of intelligence.</p>
+      <button class="btn" id="enter">Open the workspace</button>
+    </div>
+    <footer>© 2026 Bahman Moraffah. All rights reserved. Please reference this site when you use it: <button id="citeLink">how to cite</button></footer>
+  </section>
+  <section id="aboutView"></section>
+</div>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<div id="modal" hidden></div>
+<div id="toast" role="status"></div>
+<script>
+/*ENGINE*/
+</script>
+<script>
+/*UI*/
+</script>
+</body>
+</html>
